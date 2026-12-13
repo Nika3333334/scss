@@ -1,0 +1,26 @@
+@use "variables" as *;
+
+@mixin flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+@mixin container {
+    width: 90%;
+    max-width: $width;
+    margin: 0 auto;
+}
+
+@mixin button {
+    padding: 12px 25px;
+    background: $main-color;
+    color: $white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+        background: $second-color;
+    }
+}

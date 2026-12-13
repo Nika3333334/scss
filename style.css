@@ -1,0 +1,199 @@
+header {
+  background: #fff;
+  padding: 20px 0;
+}
+header .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header h2 {
+  color: #222;
+  font-size: 28px;
+}
+header nav {
+  display: flex;
+  gap: 25px;
+}
+header nav a {
+  text-decoration: none;
+  color: #555;
+  transition: 0.3s;
+}
+header nav a:hover {
+  color: #c7a17a;
+}
+header button {
+  padding: 12px 25px;
+  background: #222;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+header button:hover {
+  background: #c7a17a;
+}
+header button {
+  border-radius: 10px;
+}
+
+.hero {
+  background: #f8f7f4;
+  padding: 80px 0;
+}
+.hero .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+.hero h1 {
+  font-size: 50px;
+  color: #222;
+  margin-bottom: 20px;
+}
+.hero p {
+  color: #555;
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+.hero button {
+  padding: 12px 25px;
+  background: #222;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.hero button:hover {
+  background: #c7a17a;
+}
+.hero button {
+  border-radius: 10px;
+}
+.hero img {
+  width: 45%;
+  height: 350px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 10px;
+}
+@media (max-width: 768px) {
+  .hero .container {
+    flex-direction: column;
+  }
+  .hero h1 {
+    font-size: 35px;
+  }
+  .hero img {
+    width: 100%;
+  }
+}
+
+.products {
+  padding: 70px 0;
+}
+.products .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.products h2 {
+  text-align: center;
+  font-size: 35px;
+  color: #222;
+  margin-bottom: 40px;
+}
+.products h2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: #c7a17a;
+  margin: 15px auto;
+}
+.products .list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+.products .card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+.products .card:hover {
+  transform: translateY(-5px);
+}
+.products .card img {
+  width: 100%;
+  height: 230px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.products .card h3 {
+  margin: 15px;
+  color: #222;
+}
+.products .card p {
+  margin: 15px;
+  color: #c7a17a;
+  font-weight: bold;
+}
+.products .card button {
+  padding: 12px 25px;
+  background: #222;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.products .card button:hover {
+  background: #c7a17a;
+}
+.products .card button {
+  width: 100px;
+  height: 30px;
+  margin: 0 15px 15px;
+  border-radius: 10px;
+}
+@media (max-width: 768px) {
+  .products .list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 480px) {
+  .products .list {
+    grid-template-columns: 1fr;
+  }
+}
+
+footer {
+  background: #222;
+  color: #fff;
+  padding: 30px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+footer h2 {
+  font-size: 24px;
+}
+footer p {
+  color: #ccc;
+}
+@media (max-width: 600px) {
+  footer {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+}/*# sourceMappingURL=style.css.map */
